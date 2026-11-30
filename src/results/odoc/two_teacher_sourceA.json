@@ -1,0 +1,61 @@
+{
+  "problem": "odoc",
+  "source": "A",
+  "method": "TwoTeacher",
+  "generator": "TwoTeacher",
+  "stream": [
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "domains": {
+        "B": {
+          "disc_dsc": 81.66943015268757,
+          "cup_dsc": 72.35296700938684,
+          "mean_dsc": 77.0111985810372,
+          "supervision1_mean_dsc": 72.7738150286066,
+          "supervision2_mean_dsc": 79.39988485776874,
+          "images": 400
+        },
+        "C": {
+          "disc_dsc": 86.53296885999687,
+          "cup_dsc": 71.40128398607659,
+          "mean_dsc": 78.96712642303673,
+          "supervision1_mean_dsc": 79.90275089483806,
+          "supervision2_mean_dsc": 78.69485602556139,
+          "images": 650
+        },
+        "D": {
+          "disc_dsc": 67.57474960323125,
+          "cup_dsc": 63.2249865072306,
+          "mean_dsc": 65.39986805523091,
+          "supervision1_mean_dsc": 66.03034811126861,
+          "supervision2_mean_dsc": 64.72716715840835,
+          "images": 800
+        },
+        "E": {
+          "disc_dsc": 88.07848147785201,
+          "cup_dsc": 68.99172818818614,
+          "mean_dsc": 78.53510483301906,
+          "supervision1_mean_dsc": 81.9941441395467,
+          "supervision2_mean_dsc": 75.9893168619485,
+          "images": 101
+        }
+      },
+      "mean": {
+        "disc_dsc": 80.96390752344193,
+        "cup_dsc": 68.99274142272004,
+        "mean_dsc": 74.97832447308099,
+        "supervision1_mean_dsc": 75.17526454356499,
+        "supervision2_mean_dsc": 74.70280622592175
+      }
+    }
+  ],
+  "do_dsc": 74.97832447308099,
+  "ms_per_image": 321.556884041204,
+  "minutes": 10.455958012739817
+}

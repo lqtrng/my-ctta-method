@@ -1,0 +1,230 @@
+{
+  "problem": "prostate",
+  "source": "E",
+  "method": "OneTeacherSam",
+  "seed": 2,
+  "stream": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "F"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "domains": {
+        "A": {
+          "prostate_dsc": 45.881956188142006,
+          "mean_dsc": 45.881956188142006,
+          "head_alone_prostate_dsc": 44.63397580124629,
+          "head_alone_mean_dsc": 44.63397580124629,
+          "crop_teacher_prostate_dsc": 57.09946785108969,
+          "crop_teacher_mean_dsc": 57.09946785108969,
+          "source_only_prostate_dsc": 57.93138922722504,
+          "source_only_mean_dsc": 57.93138922722504,
+          "images": 261
+        },
+        "B": {
+          "prostate_dsc": 82.41814398078365,
+          "mean_dsc": 82.41814398078365,
+          "head_alone_prostate_dsc": 75.77701961845959,
+          "head_alone_mean_dsc": 75.77701961845959,
+          "crop_teacher_prostate_dsc": 82.08857863240176,
+          "crop_teacher_mean_dsc": 82.08857863240176,
+          "source_only_prostate_dsc": 82.65643264964625,
+          "source_only_mean_dsc": 82.65643264964625,
+          "images": 384
+        },
+        "C": {
+          "prostate_dsc": 45.386346839429855,
+          "mean_dsc": 45.386346839429855,
+          "head_alone_prostate_dsc": 42.86569952891385,
+          "head_alone_mean_dsc": 42.86569952891385,
+          "crop_teacher_prostate_dsc": 75.26467796995976,
+          "crop_teacher_mean_dsc": 75.26467796995976,
+          "source_only_prostate_dsc": 72.59848304397329,
+          "source_only_mean_dsc": 72.59848304397329,
+          "images": 158
+        },
+        "D": {
+          "prostate_dsc": 80.4789998695632,
+          "mean_dsc": 80.4789998695632,
+          "head_alone_prostate_dsc": 71.98597814309929,
+          "head_alone_mean_dsc": 71.98597814309929,
+          "crop_teacher_prostate_dsc": 76.11551712257199,
+          "crop_teacher_mean_dsc": 76.11551712257199,
+          "source_only_prostate_dsc": 78.50636803056355,
+          "source_only_mean_dsc": 78.50636803056355,
+          "images": 468
+        },
+        "F": {
+          "prostate_dsc": 78.28828853571699,
+          "mean_dsc": 78.28828853571699,
+          "head_alone_prostate_dsc": 75.23069516983554,
+          "head_alone_mean_dsc": 75.23069516983554,
+          "crop_teacher_prostate_dsc": 77.15677735139882,
+          "crop_teacher_mean_dsc": 77.15677735139882,
+          "source_only_prostate_dsc": 68.08431112081695,
+          "source_only_mean_dsc": 68.08431112081695,
+          "images": 175
+        }
+      },
+      "mean": {
+        "prostate_dsc": 66.49074708272715,
+        "mean_dsc": 66.49074708272715,
+        "head_alone_prostate_dsc": 62.098673652310914,
+        "head_alone_mean_dsc": 62.098673652310914,
+        "crop_teacher_prostate_dsc": 73.5450037854844,
+        "crop_teacher_mean_dsc": 73.5450037854844,
+        "source_only_prostate_dsc": 71.95539681444501,
+        "source_only_mean_dsc": 71.95539681444501
+      }
+    },
+    {
+      "round": 2,
+      "domains": {
+        "A": {
+          "prostate_dsc": 49.69074391798986,
+          "mean_dsc": 49.69074391798986,
+          "head_alone_prostate_dsc": 44.63397580124629,
+          "head_alone_mean_dsc": 44.63397580124629,
+          "crop_teacher_prostate_dsc": 57.09946785108969,
+          "crop_teacher_mean_dsc": 57.09946785108969,
+          "source_only_prostate_dsc": 57.93138922722504,
+          "source_only_mean_dsc": 57.93138922722504,
+          "images": 261
+        },
+        "B": {
+          "prostate_dsc": 82.26740168952885,
+          "mean_dsc": 82.26740168952885,
+          "head_alone_prostate_dsc": 75.77701961845959,
+          "head_alone_mean_dsc": 75.77701961845959,
+          "crop_teacher_prostate_dsc": 82.08857863240176,
+          "crop_teacher_mean_dsc": 82.08857863240176,
+          "source_only_prostate_dsc": 82.65643264964625,
+          "source_only_mean_dsc": 82.65643264964625,
+          "images": 384
+        },
+        "C": {
+          "prostate_dsc": 47.60964776938239,
+          "mean_dsc": 47.60964776938239,
+          "head_alone_prostate_dsc": 42.86569952891385,
+          "head_alone_mean_dsc": 42.86569952891385,
+          "crop_teacher_prostate_dsc": 75.26467796995976,
+          "crop_teacher_mean_dsc": 75.26467796995976,
+          "source_only_prostate_dsc": 72.59848304397329,
+          "source_only_mean_dsc": 72.59848304397329,
+          "images": 158
+        },
+        "D": {
+          "prostate_dsc": 82.64247360353222,
+          "mean_dsc": 82.64247360353222,
+          "head_alone_prostate_dsc": 71.98597814309929,
+          "head_alone_mean_dsc": 71.98597814309929,
+          "crop_teacher_prostate_dsc": 76.11551712257199,
+          "crop_teacher_mean_dsc": 76.11551712257199,
+          "source_only_prostate_dsc": 78.50636803056355,
+          "source_only_mean_dsc": 78.50636803056355,
+          "images": 468
+        },
+        "F": {
+          "prostate_dsc": 79.96635367072521,
+          "mean_dsc": 79.96635367072521,
+          "head_alone_prostate_dsc": 75.23069516983554,
+          "head_alone_mean_dsc": 75.23069516983554,
+          "crop_teacher_prostate_dsc": 77.15677735139882,
+          "crop_teacher_mean_dsc": 77.15677735139882,
+          "source_only_prostate_dsc": 68.08431112081695,
+          "source_only_mean_dsc": 68.08431112081695,
+          "images": 175
+        }
+      },
+      "mean": {
+        "prostate_dsc": 68.43532413023169,
+        "mean_dsc": 68.43532413023169,
+        "head_alone_prostate_dsc": 62.098673652310914,
+        "head_alone_mean_dsc": 62.098673652310914,
+        "crop_teacher_prostate_dsc": 73.5450037854844,
+        "crop_teacher_mean_dsc": 73.5450037854844,
+        "source_only_prostate_dsc": 71.95539681444501,
+        "source_only_mean_dsc": 71.95539681444501
+      }
+    },
+    {
+      "round": 3,
+      "domains": {
+        "A": {
+          "prostate_dsc": 50.6276974253277,
+          "mean_dsc": 50.6276974253277,
+          "head_alone_prostate_dsc": 44.63397580124629,
+          "head_alone_mean_dsc": 44.63397580124629,
+          "crop_teacher_prostate_dsc": 57.09946785108969,
+          "crop_teacher_mean_dsc": 57.09946785108969,
+          "source_only_prostate_dsc": 57.93138922722504,
+          "source_only_mean_dsc": 57.93138922722504,
+          "images": 261
+        },
+        "B": {
+          "prostate_dsc": 83.5943794083466,
+          "mean_dsc": 83.5943794083466,
+          "head_alone_prostate_dsc": 75.77701961845959,
+          "head_alone_mean_dsc": 75.77701961845959,
+          "crop_teacher_prostate_dsc": 82.08857863240176,
+          "crop_teacher_mean_dsc": 82.08857863240176,
+          "source_only_prostate_dsc": 82.65643264964625,
+          "source_only_mean_dsc": 82.65643264964625,
+          "images": 384
+        },
+        "C": {
+          "prostate_dsc": 50.602446197225504,
+          "mean_dsc": 50.602446197225504,
+          "head_alone_prostate_dsc": 42.86569952891385,
+          "head_alone_mean_dsc": 42.86569952891385,
+          "crop_teacher_prostate_dsc": 75.26467796995976,
+          "crop_teacher_mean_dsc": 75.26467796995976,
+          "source_only_prostate_dsc": 72.59848304397329,
+          "source_only_mean_dsc": 72.59848304397329,
+          "images": 158
+        },
+        "D": {
+          "prostate_dsc": 84.46541942845084,
+          "mean_dsc": 84.46541942845084,
+          "head_alone_prostate_dsc": 71.98597814309929,
+          "head_alone_mean_dsc": 71.98597814309929,
+          "crop_teacher_prostate_dsc": 76.11551712257199,
+          "crop_teacher_mean_dsc": 76.11551712257199,
+          "source_only_prostate_dsc": 78.50636803056355,
+          "source_only_mean_dsc": 78.50636803056355,
+          "images": 468
+        },
+        "F": {
+          "prostate_dsc": 81.52539314567953,
+          "mean_dsc": 81.52539314567953,
+          "head_alone_prostate_dsc": 75.23069516983554,
+          "head_alone_mean_dsc": 75.23069516983554,
+          "crop_teacher_prostate_dsc": 77.15677735139882,
+          "crop_teacher_mean_dsc": 77.15677735139882,
+          "source_only_prostate_dsc": 68.08431112081695,
+          "source_only_mean_dsc": 68.08431112081695,
+          "images": 175
+        }
+      },
+      "mean": {
+        "prostate_dsc": 70.16306712100604,
+        "mean_dsc": 70.16306712100604,
+        "head_alone_prostate_dsc": 62.098673652310914,
+        "head_alone_mean_dsc": 62.098673652310914,
+        "crop_teacher_prostate_dsc": 73.5450037854844,
+        "crop_teacher_mean_dsc": 73.5450037854844,
+        "source_only_prostate_dsc": 71.95539681444501,
+        "source_only_mean_dsc": 71.95539681444501
+      }
+    }
+  ],
+  "do_dsc": 66.49074708272715,
+  "ms_per_image": 336.85161804702216,
+  "minutes": 24.354371984799702,
+  "average_dsc": 68.36304611132162,
+  "degradation": -1.872299028594469
+}

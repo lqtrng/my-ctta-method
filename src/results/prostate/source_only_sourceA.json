@@ -1,0 +1,51 @@
+{
+  "problem": "prostate",
+  "source": "A",
+  "method": "source_only",
+  "stream": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "domains": {
+        "B": {
+          "prostate_dsc": 77.57862182869172,
+          "mean_dsc": 77.57862182869172,
+          "images": 384
+        },
+        "C": {
+          "prostate_dsc": 82.73224554020354,
+          "mean_dsc": 82.73224554020354,
+          "images": 158
+        },
+        "D": {
+          "prostate_dsc": 30.418029330709786,
+          "mean_dsc": 30.418029330709786,
+          "images": 468
+        },
+        "E": {
+          "prostate_dsc": 70.88709943575964,
+          "mean_dsc": 70.88709943575964,
+          "images": 421
+        },
+        "F": {
+          "prostate_dsc": 64.26713987810761,
+          "mean_dsc": 64.26713987810761,
+          "images": 175
+        }
+      },
+      "mean": {
+        "prostate_dsc": 65.17662720269446,
+        "mean_dsc": 65.17662720269446
+      }
+    }
+  ],
+  "do_dsc": 65.17662720269446,
+  "ms_per_image": 149.41136982491423,
+  "minutes": 3.9992443323135376
+}

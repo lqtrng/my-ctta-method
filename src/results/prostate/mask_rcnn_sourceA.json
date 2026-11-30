@@ -1,0 +1,52 @@
+{
+  "problem": "prostate",
+  "source": "A",
+  "method": "MaskRCNN",
+  "generator": "MaskRCNN",
+  "stream": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "domains": {
+        "B": {
+          "prostate_dsc": 75.08329844639378,
+          "mean_dsc": 75.08329844639378,
+          "images": 384
+        },
+        "C": {
+          "prostate_dsc": 77.18171043648012,
+          "mean_dsc": 77.18171043648012,
+          "images": 158
+        },
+        "D": {
+          "prostate_dsc": 38.50544141241727,
+          "mean_dsc": 38.50544141241727,
+          "images": 468
+        },
+        "E": {
+          "prostate_dsc": 65.83329027869979,
+          "mean_dsc": 65.83329027869979,
+          "images": 421
+        },
+        "F": {
+          "prostate_dsc": 54.841718095024895,
+          "mean_dsc": 54.841718095024895,
+          "images": 175
+        }
+      },
+      "mean": {
+        "prostate_dsc": 62.289091733803176,
+        "mean_dsc": 62.289091733803176
+      }
+    }
+  ],
+  "do_dsc": 62.289091733803176,
+  "ms_per_image": 310.0975334718545,
+  "minutes": 8.30027731259664
+}

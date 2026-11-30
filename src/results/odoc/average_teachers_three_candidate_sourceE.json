@@ -1,0 +1,51 @@
+{
+  "problem": "odoc",
+  "source": "E",
+  "method": "AverageTeachersThreeCandidate",
+  "generator": "AverageTeachersThreeCandidate",
+  "stream": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "domains": {
+        "A": {
+          "disc_dsc": 86.01532064184102,
+          "cup_dsc": 66.22590331158355,
+          "mean_dsc": 76.12061197671228,
+          "images": 159
+        },
+        "B": {
+          "disc_dsc": 91.4790183829947,
+          "cup_dsc": 82.41625936141548,
+          "mean_dsc": 86.94763887220509,
+          "images": 400
+        },
+        "C": {
+          "disc_dsc": 91.98721439011045,
+          "cup_dsc": 80.90481639707528,
+          "mean_dsc": 86.44601539359284,
+          "images": 650
+        },
+        "D": {
+          "disc_dsc": 88.2672714147098,
+          "cup_dsc": 76.46159994835187,
+          "mean_dsc": 82.36443568153084,
+          "images": 800
+        }
+      },
+      "mean": {
+        "disc_dsc": 89.437206207414,
+        "cup_dsc": 76.50214475460655,
+        "mean_dsc": 82.96967548101027
+      }
+    }
+  ],
+  "do_dsc": 82.96967548101027,
+  "ms_per_image": 376.9292334171597,
+  "minutes": 12.620847165584564
+}
